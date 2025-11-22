@@ -1,0 +1,45 @@
+<!-- Name: Derron Bernard | ID: 2403240 -->
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"Times New Roman",serif;background:#fff;color:#222;}
+a{text-decoration:none;color:inherit;}
+.navbar{background:#245B2A;color:#fff;padding:12px 6%;display:flex;justify-content:space-between;align-items:center;}
+.nav-left{display:flex;align-items:center;gap:10px;}
+.logo{height:50px;}
+.brand-text{font-size:22px;font-weight:bold;}
+.nav-links{list-style:none;display:flex;gap:20px;align-items:center;}
+.nav-links a{color:#fff;font-size:16px;}
+.nav-links a.active{text-decoration:underline;}
+.login-btn{padding:6px 12px;border-radius:4px;background:#FFD94C;color:#245B2A;font-weight:bold;}
+.hero{text-align:center;padding:80px 10%;background:#f3fff3;}
+.hero h1{font-size:40px;margin-bottom:10px;}
+.hero p{font-size:18px;margin-bottom:20px;}
+.btn{display:inline-block;padding:10px 22px;border-radius:6px;background:#4CAF50;color:#fff;font-size:16px;}
+.btn.primary{background:#4CAF50;}
+.features{padding:50px 10%;}
+.features h2{text-align:center;font-size:28px;margin-bottom:30px;}
+.feature-grid{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;}
+.feature-card{background:#fff;border:1px solid #ddd;border-radius:10px;padding:20px;width:260px;text-align:center;box-shadow:0 2px 4px rgba(0,0,0,0.05);}
+.feature-card h3{margin-bottom:10px;}
+footer{text-align:center;padding:15px;background:#245B2A;color:#fff;margin-top:40px;}
+.center-heading{text-align:center;margin:25px 0;font-size:26px;}
+.product-grid{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;padding:0 10% 40px;}
+.product-card{background:#fff;border:1px solid #ddd;border-radius:10px;padding:15px;width:240px;text-align:center;box-shadow:0 2px 4px rgba(0,0,0,0.05);}
+.product-card img{width:100%;border-radius:8px;margin-bottom:10px;}
+.cart-table{width:80%;margin:0 auto 20px;border-collapse:collapse;}
+.cart-table th,.cart-table td{border:1px solid #555;padding:10px;text-align:center;}
+.cart-actions{text-align:center;margin-bottom:30px;display:flex;justify-content:center;gap:15px;}
+.checkout-layout{display:flex;gap:20px;padding:0 10% 40px;flex-wrap:wrap;}
+.checkout-summary,.checkout-form{flex:1;min-width:260px;border:1px solid #ddd;border-radius:10px;padding:15px;background:#fff;}
+.checkout-summary ul{list-style:disc;margin-left:20px;margin-top:10px;}
+.checkout-form label{display:block;margin-top:10px;}
+.checkout-form input{width:100%;padding:8px;margin-top:4px;border-radius:4px;border:1px solid #aaa;}
+.invoice-main{padding:40px 10%;}
+.invoice-box{border:1px solid #ddd;border-radius:10px;padding:20px;background:#fff;max-width:500px;}
+.about-main,.auth-main{padding:40px 10%;text-align:center;}
+.auth-form{max-width:320px;margin:20px auto;border:1px solid #ddd;border-radius:10px;padding:20px;background:#fff;text-align:left;}
+.auth-form label{display:block;margin-top:10px;}
+.auth-form input{width:100%;padding:8px;margin-top:4px;border-radius:4px;border:1px solid #aaa;}
+@media(max-width:768px){
+.nav-links{flex-wrap:wrap;gap:10px;justify-content:flex-end;}
+.hero{padding:60px 5%;}
+}

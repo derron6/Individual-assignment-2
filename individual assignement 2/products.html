@@ -1,0 +1,65 @@
+<!-- Name: Derron Bernard | ID: 2403240 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SweetBite - Products</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="assets/images/logo.png" alt="SweetBite Logo" class="logo">
+            <span class="brand-text">SweetBite</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html" class="login-btn">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1 class="center-heading">Our Products</h1>
+    <section class="product-grid">
+        <article class="product-card">
+            <img src="assets/images/apple.jpg" alt="Candied Apple">
+            <h3>Candied Apple</h3>
+            <p>$500</p>
+            <button onclick="addToCart('Candied Apple', 500)">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+            <img src="assets/images/grape.jpg" alt="Grape Skewer">
+            <h3>Grape Skewer</h3>
+            <p>$300</p>
+            <button onclick="addToCart('Grape Skewer', 300)">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+            <img src="assets/images/pineapple.jpg" alt="Pineapple Candies">
+            <h3>Pineapple Candies</h3>
+            <p>$400</p>
+            <button onclick="addToCart('Pineapple Candies', 400)">Add to Cart</button>
+        </article>
+
+        <article class="product-card">
+            <img src="assets/images/strawberry.jpg" alt="Strawberry Cup">
+            <h3>Strawberry Cup</h3>
+            <p>$600</p>
+            <button onclick="addToCart('Strawberry Cup', 600)">Add to Cart</button>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 SweetBite Candied Fruits — Fruit Fun in Every Bite!</p>
+</footer>
+</body>
+</html>

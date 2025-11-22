@@ -1,0 +1,53 @@
+<!-- Name: Derron Bernard | ID: 2403240 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SweetBite - Checkout</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/script.js" defer></script>
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="nav-left">
+            <img src="assets/images/logo.png" alt="SweetBite Logo" class="logo">
+            <span class="brand-text">SweetBite</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="login.html" class="login-btn">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1 class="center-heading">Checkout</h1>
+    <section class="checkout-layout">
+        <div class="checkout-summary">
+            <h2>Order Summary</h2>
+            <ul id="checkoutItems"></ul>
+            <p id="checkoutTotal"></p>
+        </div>
+        <div class="checkout-form">
+            <h2>Customer Information</h2>
+            <form onsubmit="event.preventDefault(); generateInvoice();">
+                <label for="custName">Name</label>
+                <input id="custName" required>
+                <label for="custEmail">Email</label>
+                <input id="custEmail" type="email" required>
+                <button type="submit" class="btn primary">Place Order</button>
+            </form>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 SweetBite Candied Fruits — Fruit Fun in Every Bite!</p>
+</footer>
+</body>
+</html>
